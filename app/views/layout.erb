@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Encurtador</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="container">
+        <div class="brand-wrapper">
+          <a class="brand-center">Encurtador de links</a>
+        </div>
+      </div>
+    </header>
+    <main class="container">
+      <%= yield %>
+    </main>
+    <footer class="app-footer container">
+      <span>&copy; <%= Time.now.year %> Encurtador · </span>
+      <a href="https://github.com/luantedesco" target="_blank" rel="noopener" class="muted">github.com/luantedesco</a>
+    </footer>
+  </body>
+</html>

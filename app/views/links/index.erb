@@ -1,0 +1,43 @@
+<section class="stack">
+  <div class="hero stack">
+    <p class="muted m-0">Cole o endereço e gere um link curto.</p>
+    <form action="/links" method="post" class="form-inline">
+      <input type="url" name="url" placeholder="https://exemplo.com/" />
+      <button type="submit" class="btn">Encurtar</button>
+    </form>
+    <% if @error %>
+      <p class="m-0 error"><%= @error %></p>
+    <% end %>
+  </div>
+  <div class="card">
+    <h2 class="m-0">Links Recentes</h2>
+    <div class="table-wrap">
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Curto</th>
+            <th>Original</th>
+            <th>Criado</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% Link.all.each do |link| %>
+            <tr>
+              <td>
+                <a href="/<%= link.short_code %>" target="_blank" class="link break">
+                  <%= request.base_url %>/<%= link.short_code %>
+                </a>
+              </td>
+              <td>
+                <a href="<%= link.original_url %>" target="_blank" title="<%= link.original_url %>" class="link break url-truncate">
+                  <%= truncate(link.original_url, 40) %>
+                </a>
+              </td>
+              <td class="muted"><%= format_time(link.created_at, "%d/%m/%Y %H:%M") %></td>
+            </tr>
+          <% end %>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
