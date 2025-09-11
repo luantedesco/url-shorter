@@ -2,7 +2,7 @@ class Link
   attr_accessor :id, :original_url, :code, :created_at
 
   def initialize(attributes = {})
-    attributes = attributes.transform_keys(&:to_sym) if attributes.keys.first.is_a?(String)
+    attributes = attributes.transform_keys(&:to_sym)
 
     @id = attributes[:id]
     @original_url = attributes[:original_url]
@@ -15,8 +15,8 @@ class Link
     rows.map { |row| new(row) }
   end
 
-  def self.find_by_code(code)
-    row = DB.get_first_row("SELECT * FROM links WHERE code = ?", code)
+  def self.find_by(column, value)
+    row = DB.get_first_row("SELECT * FROM links WHERE #{column} = ?", value)
     row ? new(row) : nil
   end
 

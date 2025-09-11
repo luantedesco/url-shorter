@@ -2,7 +2,14 @@
   <div class="hero stack">
     <p class="muted m-0">Cole o endereço e gere um link curto.</p>
     <form action="/links" method="post" class="form-inline">
-      <input type="url" name="url" placeholder="https://exemplo.com/" />
+      <div class="form-group">
+        <label for="original_url">URL original</label>
+        <input type="url" name="original_url" placeholder="https://exemplo.com/" required />
+      </div>
+      <div class="form-group">
+        <label for="custom_url">URL personalizada</label>
+        <input type="text" name="custom_url" placeholder="Opcional" />
+      </div>
       <button type="submit" class="btn">Encurtar</button>
     </form>
     <% if @error %>

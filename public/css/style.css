@@ -96,9 +96,25 @@ body {
 }
 
 .form-inline {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 12px;
+  display: flex;
+  gap: 16px;
+  align-items: flex-end;
+}
+
+.form-inline .form-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.form-inline label {
+  margin-bottom: 4px;
+  font-size: 0.9em;
+}
+
+.form-inline .btn {
+  white-space: nowrap;
+  height: 44px;
 }
 
 input[type='text'],
@@ -109,9 +125,14 @@ input[type='url'] {
   border: 1px solid rgba(168, 189, 255, 0.18);
   background: var(--panel-2);
   color: var(--text);
+  outline: none;
 }
 input::placeholder {
   color: #91a2c6;
+}
+input:focus {
+  border-color: rgba(59, 130, 246, 0.6);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
 }
 
 .btn {
