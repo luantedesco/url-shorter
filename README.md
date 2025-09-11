@@ -1,6 +1,6 @@
 # Gerar o arquivo README.md diretamente para download sem depender de conversão
 
-readme_content = """# 🔗 URL Shorter
+# 🔗 URL Shorter
 
 Um encurtador de URLs simples desenvolvido em **Ruby**, utilizando **Rack/Sinatra** e **SQLite** como banco de dados.  
 O objetivo deste projeto foi **aprender e praticar conceitos de Ruby, MVC, serviços e banco de dados**.
