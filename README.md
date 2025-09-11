@@ -8,8 +8,8 @@ O objetivo deste projeto foi **aprender e praticar conceitos de Ruby, MVC, servi
 ## 🚀 Funcionalidades
 
 - Encurtar URLs longas em códigos curtos únicos.
+- Encirtar URLs para codigos personalizados e únicos.
 - Redirecionar URLs curtas para o endereço original.
-- Normalizar URLs (adicionando `http://` quando necessário).
 - Interface simples em **HTML + CSS**.
 - Persistência de dados usando **SQLite**.
 
