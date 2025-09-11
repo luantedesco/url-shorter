@@ -2,6 +2,8 @@ class Link
   attr_accessor :id, :original_url, :code, :created_at
 
   def initialize(attributes = {})
+    attributes = attributes.transform_keys(&:to_sym) if attributes.keys.first.is_a?(String)
+
     @id = attributes[:id]
     @original_url = attributes[:original_url]
     @code = attributes[:code]

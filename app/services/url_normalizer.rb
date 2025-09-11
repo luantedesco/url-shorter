@@ -1,3 +1,5 @@
+require "uri"
+
 class UrlNormalizer
   def self.normalize(url)
     uri = URI.parse(url)

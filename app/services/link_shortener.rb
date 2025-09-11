@@ -10,7 +10,7 @@ class LinkShortener
     existing_link = Link.find_by_code(normalized_url)
     return [existing_link, nil] if existing_link
 
-    code = ShortCodeGenerator.generate
+    code = CodeGenerator.generate
     new_link = Link.create(original_url: normalized_url, code: code)
     [new_link, nil]
   end
