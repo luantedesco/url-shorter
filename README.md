@@ -28,39 +28,43 @@ O objetivo deste projeto foi **aprender e praticar conceitos de Ruby, MVC, servi
 
 ## 📂 Estrutura do projeto
 
+```
 url-shorter/
 ├── app/
-│ ├── controllers/ # Controladores da aplicação
-│ ├── models/ # Modelos (Link)
-│ ├── services/ # Serviços (gerador de código, normalizador, etc.)
-│ └── views/ # Views em ERB
-├── db/ # Banco SQLite e migrações
-├── public/ # Arquivos estáticos (CSS)
-├── config.ru # Arquivo para inicializar o Rack
-├── Gemfile # Dependências
-└── README.md # Documentação
+│ ├── controllers/
+│ ├── models/
+│ ├── services/
+│ └── views/
+├── db/
+├── public/
+├── config.ru
+├── Gemfile
+└── README.md
+```
 
 ---
 
 ## ▶️ Como rodar o projeto
 
-### 1. Clonar o repositório
+### 1. Tenha a versão 3.4.5 do ruby instalada
+
+### 2. Clonar o repositório
 
 ```bash
 git clone https://github.com/luantedesco/url-shorter.git
 cd url-shorter
 ```
 
-### 2. Instalar dependências
+### 3. Instalar dependências
 
 bundle install
 
-### 3. Criar e popular o banco de dados
+### 4. Criar e popular o banco de dados
 
 ruby db/migrate.rb
 ruby db/seed.rb # opcional
 
-### 4. Rodar a aplicação
+### 5. Rodar a aplicação
 
 rackup
 
