@@ -8,10 +8,10 @@ class LinksController < ApplicationController
   end
 
   post "/" do
-    _link, error = LinkShortener.shorten(params[:url])
+    _link, error = LinkShortener.shorten(params[:original_url], params[:custom_url])
     if error
       status 422
-      @error = "Unvalid URL"
+      @error = error
       @links = Link.all
       erb :"links/index"
     else

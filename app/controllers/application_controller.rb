@@ -13,7 +13,7 @@ class ApplicationController < Sinatra::Base
   end
 
   get "/:code" do
-    link = Link.find_by_code(params[:code])
+    link = Link.find_by("code", params[:code])
     if link
       redirect link.original_url
     else
