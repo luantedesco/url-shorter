@@ -12,7 +12,7 @@ class CreateLinks
       CREATE TABLE IF NOT EXISTS links (
         id INTEGER PRIMARY KEY AUTOINCREMENT,
         original_url TEXT NOT NULL,
-        short_code TEXT NOT NULL UNIQUE,
+        code TEXT NOT NULL UNIQUE,
         created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
       )
       SQL

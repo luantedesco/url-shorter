@@ -1,5 +1,5 @@
 require_relative "url_normalizer"
-require_relative "short_code_generator"
+require_relative "code_generator"
 require_relative "../models/link"
 
 class LinkShortener

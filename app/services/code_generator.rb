@@ -1,6 +1,6 @@
 require "securerandom"
 
-class ShortCodeGenerator
+class CodeGenerator
   DEFAULT_LENGTH = 6
 
   def self.generate(length = DEFAULT_LENGTH)

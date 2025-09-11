@@ -24,8 +24,8 @@
           <% Link.all.each do |link| %>
             <tr>
               <td>
-                <a href="/<%= link.short_code %>" target="_blank" class="link break">
-                  <%= request.base_url %>/<%= link.short_code %>
+                <a href="/<%= link.code %>" target="_blank" class="link break">
+                  <%= request.base_url %>/<%= link.code %>
                 </a>
               </td>
               <td>
